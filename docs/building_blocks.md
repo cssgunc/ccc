@@ -7,12 +7,14 @@ This guide shows you how to make two common updates to the CCC website **using o
 
 You do not need to know how to code. Every step says exactly where to click and exactly what to copy and paste. Wherever you see text in **ALL CAPITAL LETTERS** inside a code block, that is a placeholder: replace it with your own information (and delete the capital letters).
 
+> **Note:** The `ccc_fork` repository (https://github.com/CampusCommunityCoalition/ccc_fork) is a fork of the original `ccc` repository (https://github.com/cssgunc/ccc). All links in this guide point to the fork.
+
 ---
 
 ## Before you start (one-time checklist)
 
 - You need a free **GitHub account** that has been given **write access** to the project. The repository owner must add you as a collaborator. If you ever see a message like _"You need to fork this repository to propose changes"_, **stop**: it means you don't have write access yet. Ask the developer to add you.
-- The project lives here: **https://github.com/cssgunc/ccc**
+- The project lives here: **https://github.com/CampusCommunityCoalition/ccc_fork**
 - When you save a change (called a **commit**) to the `main` branch, the live website rebuilds itself automatically. This usually takes **1 to 3 minutes**. If a change has a mistake that prevents the site from building, the previous version of the site stays online, so you cannot "take the website down" by making a typo.
 
 ### Words used in this guide
@@ -38,7 +40,7 @@ You do not need to know how to code. Every step says exactly where to click and 
 
 You will repeat these same steps for each file you edit.
 
-1. Go to **https://github.com/cssgunc/ccc** and sign in.
+1. Go to **https://github.com/CampusCommunityCoalition/ccc_fork** and sign in.
 2. Make sure the branch selector (a button near the top left of the file list, with a branch icon) says **`main`**.
 3. Click the folder names to navigate to the file (the exact path is given in each part below).
 4. Once you are looking at the file, click the **pencil icon** (✏️, labeled "Edit this file") near the top right of the file's contents.
@@ -58,7 +60,7 @@ You will repeat these same steps for each file you edit.
 # Part 1: Update Partners on the "Who We Are" page
 
 **File to edit:** `app/routes/people.tsx`
-(Click `app` → `routes` → `people.tsx`. Direct link: https://github.com/cssgunc/ccc/blob/main/app/routes/people.tsx)
+(Click `app` → `routes` → `people.tsx`. Direct link: https://github.com/CampusCommunityCoalition/ccc_fork/blob/main/app/routes/people.tsx)
 
 ## How the Partners section is organized
 
@@ -264,7 +266,7 @@ You **must do Step 1 before Step 2.** If the PDF isn't uploaded yet, the site wi
     - Remember the exact spelling **and capital letters**. `My-Report.pdf` and `my-report.pdf` count as _different_ files.
     - Good example: `CCC-Alcohol-Survey-Report-2026.pdf`
     - The file must be **under 25 MB** (GitHub's limit for uploading in the browser).
-2. Go to the upload page: **https://github.com/cssgunc/ccc/upload/main/app/assets**
+2. Go to the upload page: **https://github.com/CampusCommunityCoalition/ccc_fork/upload/main/app/assets**
    (Or navigate: repository home → `app` → `assets` → click the **"Add file"** button → **"Upload files"**.)
 3. Make sure the page says you are uploading into `app/assets` (see the breadcrumb at the top).
 4. Drag your PDF onto the page (or click "choose your files").
@@ -273,7 +275,7 @@ You **must do Step 1 before Step 2.** If the PDF isn't uploaded yet, the site wi
 ## Step 2: Add the report to the Resources page
 
 **File to edit:** `app/routes/research.tsx`
-(Click `app` → `routes` → `research.tsx`. Direct link: https://github.com/cssgunc/ccc/blob/main/app/routes/research.tsx)
+(Click `app` → `routes` → `research.tsx`. Direct link: https://github.com/CampusCommunityCoalition/ccc_fork/blob/main/app/routes/research.tsx)
 
 Open it with the pencil icon (✏️). You will make **two separate pastes** in this one file, then commit once at the end.
 
